@@ -1,0 +1,72 @@
+{
+  "jobs": [
+    {
+      "id": "3ff6def4-63a5-4b36-b762-6e13c6f7f0c7",
+      "title": "Field and Events Marketing Manager, Canada",
+      "department": "Marketing",
+      "team": "Marketing",
+      "employmentType": "FullTime",
+      "location": "Toronto, ON",
+      "secondaryLocations": [],
+      "publishedAt": "2026-12-19T07:04:30.756+00:00",
+      "isListed": true,
+      "isRemote": true,
+      "workplaceType": "Hybrid",
+      "address": {
+        "postalAddress": {
+          "addressRegion": "Ontario",
+          "addressCountry": "Canada",
+          "addressLocality": "Toronto"
+        }
+      },
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/3ff6def4-63a5-4b36-b762-6e13c6f7f0c7",
+      "applyUrl": "https://jobs.ashbyhq.com/ramp/3ff6def4-63a5-4b36-b762-6e13c6f7f0c7/application",
+      "descriptionHtml": "(description removed)",
+      "descriptionPlain": "(description removed)"
+    },
+    {
+      "id": "d84bbf19-572a-499c-9c87-0c154ce85caf",
+      "title": "Account Manager | Mid-Market",
+      "department": "Sales",
+      "team": "Account Manager",
+      "employmentType": "FullTime",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+        {
+          "location": "San Francisco, CA",
+          "address": {
+            "postalAddress": {
+              "addressRegion": "California ",
+              "addressCountry": "USA",
+              "addressLocality": "San Fransisco"
+            }
+          }
+        },
+        {
+          "location": "Remote (US)",
+          "address": {
+            "postalAddress": {
+              "addressCountry": "United States"
+            }
+          }
+        }
+      ],
+      "publishedAt": "2026-09-23T16:15:40.412+00:00",
+      "isListed": true,
+      "isRemote": true,
+      "workplaceType": "Remote",
+      "address": {
+        "postalAddress": {
+          "addressRegion": "NY",
+          "addressCountry": "USA",
+          "addressLocality": "New York City"
+        }
+      },
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/d84bbf19-572a-499c-9c87-0c154ce85caf",
+      "applyUrl": "https://jobs.ashbyhq.com/ramp/d84bbf19-572a-499c-9c87-0c154ce85caf/application",
+      "descriptionHtml": "(description removed)",
+      "descriptionPlain": "(description removed)"
+    }
+  ],
+  "apiVersion": "1"
+}

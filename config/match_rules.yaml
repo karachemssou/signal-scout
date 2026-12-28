@@ -1,0 +1,36 @@
+# Which job titles count as a GTM signal. This is the only place to change them.
+#
+# Titles are simplified before matching: lower case, "&" becomes "and", and
+# punctuation becomes a space. So "Go-to-Market Engineer" is "go to market engineer"
+# and "Rev Ops" / "Rev-Ops" are both "rev ops".
+#
+# A job is kept when at least one include pattern matches and no exclude pattern does.
+
+include:
+  gtm_engineer:
+    # Up to two words in between: "GTM Systems Engineer", "GTM AI Engineering".
+    - '\b(gtm|go to market) (\w+ ){0,2}engineer(s|ing)?\b'
+  revops:
+    - '\brev ?ops\b'
+    - '\brevenue op(s|erations?)\b'
+  growth_engineer:
+    - '\bgrowth (gtm )?engineer(s|ing)?\b'
+  marketing_ops:
+    - '\b(marketing|mktg) op(s|erations?)\b'
+  sales_ops:
+    # "Post-Sales Operations" is customer success work, not sales operations.
+    - '(?<!post )\bsales op(s|erations?)\b'
+  demand_gen:
+    - '\bdemand gen(eration)?\b'
+
+exclude:
+  # People who hire for, sell to or support these teams, not members of them.
+  - '\b(recruit(er|ers|ing|ment)|talent|sourcer)\b'
+  - '\baccount executive\b'
+  - '\bexecutive assistant\b'
+  - '\bcounsel\b'
+
+# Close variants seen on real boards that are NOT kept, because they are not on the
+# agreed list. Move one into `include` to start tracking it:
+#   gtm_ops:     '\b(gtm|go to market) (\w+ and )?op(s|erations?)\b'   GTM Operations
+#   gtm_systems: '\b(gtm|go to market) systems\b'                      GTM Systems Manager

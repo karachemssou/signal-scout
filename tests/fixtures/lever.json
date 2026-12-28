@@ -1,0 +1,72 @@
+[
+  {
+    "additionalPlain": "(description removed)",
+    "additional": "(description removed)",
+    "categories": {
+      "commitment": "Full-Time",
+      "department": "Sales",
+      "location": "United States",
+      "team": "Account Executives",
+      "allLocations": [
+        "United States"
+      ]
+    },
+    "createdAt": 1792442441910,
+    "descriptionPlain": "(description removed)",
+    "description": "(description removed)",
+    "id": "c9d67492-439a-4f98-b9a2-89bd3853d95d",
+    "lists": [],
+    "salaryRange": {
+      "min": 80000,
+      "max": 160000,
+      "currency": "USD",
+      "interval": "per-year-salary"
+    },
+    "salaryDescription": "(description removed)",
+    "salaryDescriptionPlain": "(description removed)",
+    "text": "Account Executive, Commercial",
+    "country": "US",
+    "workplaceType": "remote",
+    "opening": "(description removed)",
+    "openingPlain": "(description removed)",
+    "descriptionBody": "(description removed)",
+    "descriptionBodyPlain": "(description removed)",
+    "hostedUrl": "https://jobs.lever.co/outreach/c9d67492-439a-4f98-b9a2-89bd3853d95d",
+    "applyUrl": "https://jobs.lever.co/outreach/c9d67492-439a-4f98-b9a2-89bd3853d95d/apply"
+  },
+  {
+    "additionalPlain": "(description removed)",
+    "additional": "(description removed)",
+    "categories": {
+      "commitment": "Full-Time",
+      "department": "Sales",
+      "location": "United States",
+      "team": "Account Managers",
+      "allLocations": [
+        "United States"
+      ]
+    },
+    "createdAt": 1792003471502,
+    "descriptionPlain": "(description removed)",
+    "description": "(description removed)",
+    "id": "c169ccd7-bed1-4337-84ec-5ebd659e23cb",
+    "lists": [],
+    "salaryRange": {
+      "min": 120000,
+      "max": 165000,
+      "currency": "USD",
+      "interval": "per-year-salary"
+    },
+    "salaryDescription": "(description removed)",
+    "salaryDescriptionPlain": "(description removed)",
+    "text": "Account Manager, Commercial",
+    "country": "US",
+    "workplaceType": "remote",
+    "opening": "(description removed)",
+    "openingPlain": "(description removed)",
+    "descriptionBody": "(description removed)",
+    "descriptionBodyPlain": "(description removed)",
+    "hostedUrl": "https://jobs.lever.co/outreach/c169ccd7-bed1-4337-84ec-5ebd659e23cb",
+    "applyUrl": "https://jobs.lever.co/outreach/c169ccd7-bed1-4337-84ec-5ebd659e23cb/apply"
+  }
+]

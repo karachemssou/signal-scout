@@ -1,0 +1,103 @@
+{
+  "jobs": [
+    {
+      "absolute_url": "https://stripe.com/jobs/search?gh_jid=8334550",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": true
+        }
+      ],
+      "education": "education_required",
+      "internal_job_id": 3602610,
+      "location": {
+        "name": "Singapore"
+      },
+      "metadata": null,
+      "id": 8334550,
+      "updated_at": "2026-12-15T17:30:29-05:00",
+      "requisition_id": "See Opening ID",
+      "title": "Demand Generation Manager, Startups, APAC",
+      "company_name": "Stripe",
+      "first_published": "2026-11-12T22:52:38-05:00",
+      "language": "en",
+      "application_deadline": null,
+      "content": "(description removed)",
+      "departments": [
+        {
+          "id": 79918,
+          "name": "2313 Marketing - APAC",
+          "child_ids": [],
+          "parent_id": 78697
+        }
+      ],
+      "offices": [
+        {
+          "id": 86997,
+          "name": "Singapore Locations",
+          "location": null,
+          "child_ids": [],
+          "parent_id": 4260
+        }
+      ],
+      "ai_disclaimer": null,
+      "include_ai_disclaimer": false,
+      "ai_opt_out_request_url": "http://app.greenhouse.io/ai_opt_out_request/job_post/8334550/ai_opt_out"
+    },
+    {
+      "absolute_url": "https://stripe.com/jobs/search?gh_jid=8138044",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "education": "education_required",
+      "internal_job_id": 3522152,
+      "location": {
+        "name": "San Francisco, CA"
+      },
+      "metadata": null,
+      "id": 8138044,
+      "updated_at": "2026-12-15T17:31:45-05:00",
+      "requisition_id": "See Opening ID",
+      "title": "Account Executive, AI Sales",
+      "company_name": "Stripe",
+      "first_published": "2026-09-18T13:27:51-04:00",
+      "language": "en",
+      "application_deadline": null,
+      "content": "(description removed)",
+      "departments": [
+        {
+          "id": 380786,
+          "name": "1654 Account Executives (AI)",
+          "child_ids": [],
+          "parent_id": 297997
+        }
+      ],
+      "offices": [
+        {
+          "id": 65234,
+          "name": "US",
+          "location": null,
+          "child_ids": [],
+          "parent_id": 673
+        }
+      ],
+      "ai_disclaimer": null,
+      "include_ai_disclaimer": false,
+      "ai_opt_out_request_url": "http://app.greenhouse.io/ai_opt_out_request/job_post/8138044/ai_opt_out"
+    }
+  ],
+  "meta": {
+    "total": 2
+  }
+}
